@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rumah Baju Aisyah</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#fffaf7;color:#44352f}
+header{background:#a96f68;color:white;padding:25px;text-align:center}
+nav{background:#f1dcd5;padding:15px;text-align:center}
+nav a{margin:10px;color:#65443d;text-decoration:none;font-weight:bold}
+.hero{text-align:center;padding:40px 15px;background:#f8e9e3}
+.container{padding:20px 15px}
+.container h2{text-align:center}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.card{background:white;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:15px;box-shadow:0 2px 8px #ddd}
+.card img{width:100%;height:170px;object-fit:cover}
+.price{color:#a96f68;font-weight:bold}
+button{background:#a96f68;color:white;border:0;padding:12px;border-radius:7px}
+.contact{text-align:center;background:#f1dcd5;padding:30px 15px}
+footer{text-align:center;background:#a96f68;color:white;padding:18px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Rumah Baju Aisyah</h1>
+<p>Fashion Cantik, Nyaman dan Terjangkau</p>
+</header>
+
+<nav>
+<a href="#beranda">Beranda</a>
+<a href="#produk">Produk</a>
+<a href="#kontak">Kontak</a>
+</nav>
+
+<section class="hero" id="beranda">
+<h2>Selamat Datang di Rumah Baju Aisyah</h2>
+<p>Temukan koleksi pakaian pilihan untuk penampilan sehari-hari.</p>
+<button onclick="location.href='#produk'">Belanja Sekarang</button>
+</section>
+
+<section class="container" id="produk">
+<h2>Katalog Produk</h2>
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=500">
+<h3>Dress Wanita</h3>
+<p class="price">Rp150.000</p>
+<button onclick="pesan('Dress Wanita')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=500">
+<h3>Atasan Wanita</h3>
+<p class="price">Rp85.000</p>
+<button onclick="pesan('Atasan Wanita')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=500">
+<h3>Celana Wanita</h3>
+<p class="price">Rp100.000</p>
+<button onclick="pesan('Celana Wanita')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500">
+<h3>Fashion Pilihan</h3>
+<p class="price">Rp120.000</p>
+<button onclick="pesan('Fashion Pilihan')">Pesan</button>
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="kontak">
+<h2>Hubungi Kami</h2>
+<p>Silakan hubungi kami untuk pemesanan.</p>
+<button onclick="pesan('Informasi produk')">Hubungi WhatsApp</button>
+</section>
+
+<footer>
+<p>© 2026 Rumah Baju Aisyah</p>
+<p>Terima kasih telah berbelanja.</p>
+</footer>
+
+<script>
+function pesan(produk){
+const nomor="628XXXXXXXXXX";
+const teks="Halo, saya ingin memesan "+produk;
+window.open("https://wa.me/"+nomor+"?text="+encodeURIComponent(teks),"_blank");
+}
+</script>
+
+</body>
+</html>
